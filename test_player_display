@@ -1,0 +1,17 @@
+from testing_base import *
+import source.Player as player
+
+player_1 = player.Player("Madi", 50)
+player_1.setHand([getCard("Spades", 1),getCard("Hearts",8)], True)
+player_1.addCard(getCard("Clubs", 5), False)
+player_1.playerInformationDisplay()
+player_1.clearHand()
+player_1.playerInformationDisplay()
+
+player_2 = player.Player("Lucie", 100)
+player_2.setHand([], True)
+player_2.playerInformationDisplay()
+player_2.setHand([getCard("Diamonds", 13),getCard("Clubs", 5), getCard("Diamonds", 13)], True)
+player_2.playerInformationDisplay()
+player_2.clearHand()
+player_2.playerInformationDisplay()
