@@ -1,4 +1,4 @@
-from testing_base import *
+from test.assets.testing_base import *
 
 def test_show_hand():
 

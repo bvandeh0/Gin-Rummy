@@ -1,5 +1,5 @@
-from testing_base import *
-import source.CardGames as cardgames
+from test.assets.testing_base import *
+import CardGames as cardgames
 
 def test_highest_card_1():
 

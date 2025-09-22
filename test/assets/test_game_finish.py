@@ -1,5 +1,5 @@
-from testing_base import *
-import source.CardGames as cardgames
+from test.assets.testing_base import *
+import CardGames as cardgames
 
 def test_game_finish_1():
     Player1 = Player("Player1")

@@ -2,8 +2,8 @@ import sys
 sys.path.append("../")
 sys.path.append("../source/")
 
-import source.CardGames as cg
-from testing_base import *
+import CardGames as cg
+from test.assets.testing_base import *
 
 # Make new function for every test
 def test_no_melds():

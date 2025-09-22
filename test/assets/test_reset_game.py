@@ -1,9 +1,9 @@
-from testing_base import *
-import source.CardGames as cardgames
-import source.Player as player
-import source.Dealer as dealer
-from source.Card import Card
-from source.Deck import Deck
+from test.assets.testing_base import *
+import CardGames as cardgames
+import Player as player
+import Dealer as dealer
+from Card import Card
+from Deck import Deck
 
 def test_reset_game_1():
     # Test with 2 players, where 20 cards need to be dealt from the 52 card deck

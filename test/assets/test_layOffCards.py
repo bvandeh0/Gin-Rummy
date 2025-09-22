@@ -2,8 +2,8 @@ import sys
 sys.path.append("../")
 sys.path.append("../source/")
 
-import source.CardGames as cg
-from testing_base import *
+import CardGames as cg
+from test.assets.testing_base import *
 
 
 # Layoffs should not happen if the knocking player has gin or big gin

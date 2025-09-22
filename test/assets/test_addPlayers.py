@@ -1,4 +1,4 @@
-from testing_base import *
+from test.assets.testing_base import *
 
 print("Correct input:")
 addPlayers () # enter the correct inputs so it passes

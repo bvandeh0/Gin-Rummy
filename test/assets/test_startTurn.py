@@ -1,5 +1,5 @@
-from testing_base import *
-from source.CardGames import *
+from test.assets.testing_base import *
+from CardGames import *
 
 startTurn("Alice") # Enter correct initials. This should return True
 startTurn("Bob") # Enter correct initials. This should return True

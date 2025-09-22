@@ -45,8 +45,8 @@ def test_create_title_screen():
 
 
 from unittest.mock import patch, MagicMock
-from testing_base import *
-from source.CardGames import askToShowRules, showRules
+from test.assets.testing_base import *
+from CardGames import askToShowRules, showRules
 
 def test_ask_to_show_rules_yes():
     # Mock input to simulate the user entering 'y'

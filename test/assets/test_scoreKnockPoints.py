@@ -2,8 +2,8 @@ import sys
 sys.path.append("../")
 sys.path.append("../source/")
 
-from testing_base import *
-import source.CardGames as cardgames
+from test.assets.testing_base import *
+import CardGames as cardgames
 
 # test when Player A knocks and has less deadwood than Player B
 def test_scoreKnock1():

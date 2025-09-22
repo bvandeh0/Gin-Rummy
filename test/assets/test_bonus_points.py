@@ -2,9 +2,9 @@ import sys
 sys.path.append("../")
 sys.path.append("../source/")
 
-import source.CardGames as cg
-import source.Player as player
-from testing_base import *
+import CardGames as cg
+import Player as player
+from test.assets.testing_base import *
 
 import random
 

@@ -2,8 +2,8 @@ import sys
 sys.path.append("../")
 sys.path.append("../source/")
 
-from source.CardGames import *
-from source.Main import *
+from CardGames import *
+from Main import *
 
 def getCard( suit, value):
   deck = Deck()

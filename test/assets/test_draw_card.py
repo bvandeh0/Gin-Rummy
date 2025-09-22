@@ -1,4 +1,4 @@
-from testing_base import *
+from test.assets.testing_base import *
 
 def test_player_display():
     matthew = Player("Matthew")
